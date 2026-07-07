@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hedera KYC Deployer</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- Google Fonts for Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>Hedera Native KYC Deployer</h1>
+        <p>Deploy smart contracts securely using HashPack.</p>
+      </header>
+
+      <main>
+        <div class="card" id="connection-card">
+          <h2>1. Connect Wallet</h2>
+          <p>Please connect your HashPack wallet to the Hedera Testnet.</p>
+          <button id="connect-btn" class="btn primary-btn">Connect HashPack</button>
+          <button id="disconnect-btn" class="btn secondary-btn" style="display: none; background: #dc3545; border-color: #dc3545;">Disconnect</button>
+          <p id="wallet-status" class="status-text text-gray">Not connected</p>
+        </div>
+
+        <div class="card disabled" id="deployment-card">
+          <h2>2. Deploy KYC Contract</h2>
+          <p>Set the admin address (e.g., your Multisig EVM Address).</p>
+          
+          <div class="input-group">
+            <label for="admin-address">Admin EVM Address</label>
+            <input type="text" id="admin-address" placeholder="0x00000000000000000000000000000000008f74c3">
+          </div>
+          
+          <button id="deploy-btn" class="btn primary-btn" disabled>Deploy Contract via HashPack</button>
+          
+          <div id="deploy-status-container" class="hidden">
+            <p id="deploy-status" class="status-text text-blue">Deploying...</p>
+            <div id="contract-info" class="success-box hidden">
+              <p><strong>Contract Deployed Successfully!</strong></p>
+              <p>Address: <span id="deployed-address" class="highlight"></span></p>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+    
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

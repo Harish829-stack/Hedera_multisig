@@ -1,0 +1,30 @@
+{
+  "name": "hedera-hashpack-frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0",
+    "vite-plugin-node-polyfills": "^0.28.0"
+  },
+  "dependencies": {
+    "@hashgraph/hedera-wallet-connect": "^2.1.3",
+    "@hashgraph/sdk": "^2.81.0",
+    "@hiero-ledger/sdk": "^2.79.0",
+    "@reown/appkit-common": "^1.8.21",
+    "@reown/appkit-controllers": "^1.8.21",
+    "@reown/appkit-utils": "^1.8.21",
+    "@reown/walletkit": "^1.5.6",
+    "@walletconnect/jsonrpc-http-connection": "^1.0.8",
+    "@walletconnect/jsonrpc-utils": "^1.0.8",
+    "@walletconnect/modal": "^2.7.0",
+    "@walletconnect/sign-client": "^2.23.10",
+    "@walletconnect/utils": "^2.23.10",
+    "ethers": "^6.11.1"
+  }
+}
